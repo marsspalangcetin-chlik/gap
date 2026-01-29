@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 200px);
+  gap: 35px;
+}
+
+.card {
+  width: 200px;
+  height: 200px;
+  background: #8e5bb5;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.card span {
+  width: 36px;
+  height: 36px;
+  background: orange;
+  border-radius: 5px;
+border: 1px solid black;
+}
+
+/* joylashuvlar */
+.tl {
+  align-items: flex-start;
+}
+
+.left {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.tl4 {
+  align-items: flex-start;
+}
+
+.tr {
+  justify-content: space-between;
+}
+
+.tc {
+  justify-content: center;
+}
+
+.bottom {
+  align-items: flex-end;
+}
+
+.center {
+  justify-content: center;
+  align-items: center;
+}
